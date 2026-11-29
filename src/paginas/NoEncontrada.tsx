@@ -1,11 +1,12 @@
 import { Link } from "react-router-dom";
+import { paginas } from "../config/paginas";
+import { useMetadatos } from "../hooks/useMetadatos";
 
 export default function NoEncontrada() {
+  useMetadatos(paginas.noEncontrada);
+
   return (
     <section className="flex min-h-screen items-center justify-center bg-neutral-950 px-6 pt-24">
-      <title>Página no encontrada | 217 Funcional GYM</title>
-      <meta name="robots" content="noindex" />
-
       <div className="max-w-md rounded-2xl border border-zinc-800 bg-zinc-900/80 p-8 text-center backdrop-blur-md">
         <p className="font-staatliches text-7xl text-brand-gold">404</p>
         <h1 className="mt-2 font-staatliches text-3xl tracking-wide text-white">

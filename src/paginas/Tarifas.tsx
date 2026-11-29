@@ -4,6 +4,8 @@ import { Link } from "react-router-dom";
 
 import bannerDesktop from "../assets/Mancuernero-desktop.webp";
 import bannerMobile from "../assets/Mancuernero-mobile.webp";
+import { paginas } from "../config/paginas";
+import { useMetadatos } from "../hooks/useMetadatos";
 
 const tarjetaVariants: Variants = {
   hidden: { opacity: 0, y: 40 },
@@ -11,14 +13,10 @@ const tarjetaVariants: Variants = {
 };
 
 export default function Tarifas() {
+  useMetadatos(paginas.tarifas);
+
   return (
     <>
-      <title>Tarifas | 217 Funcional GYM</title>
-      <meta
-        name="description"
-        content="Consulta las tarifas de 217 Funcional GYM en Ugena (Toledo): sin matrícula y sin permanencia."
-      />
-
       <section className="relative h-[60svh] laptop:min-h-100 overflow-hidden">
         <picture className="absolute inset-0 w-full h-full pointer-events-none">
           <source

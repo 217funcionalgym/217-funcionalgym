@@ -4,6 +4,8 @@ import type { Variants } from "framer-motion";
 
 import bannerDesktop from "../assets/Horario-desktop.webp";
 import bannerMobile from "../assets/Horario-mobile.webp";
+import { paginas } from "../config/paginas";
+import { useMetadatos } from "../hooks/useMetadatos";
 
 const tarjetaVariants: Variants = {
   hidden: { opacity: 0, y: 40 },
@@ -11,14 +13,10 @@ const tarjetaVariants: Variants = {
 };
 
 export default function Horario() {
+  useMetadatos(paginas.horario);
+
   return (
     <>
-      <title>Horario | 217 Funcional GYM</title>
-      <meta
-        name="description"
-        content="Consulta el horario de 217 Funcional GYM en Ugena (Toledo) y planifica tus entrenamientos."
-      />
-
       <section className="relative h-[60svh] laptop:min-h-116 overflow-hidden">
         <picture className="absolute inset-0 w-full h-full pointer-events-none">
           <source

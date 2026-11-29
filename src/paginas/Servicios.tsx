@@ -8,6 +8,8 @@ import bannerMobile from "../assets/Servicios-mobile.webp";
 import fitnessImg from "../assets/Sala-musculacion-mobile.webp";
 import functionalImg from "../assets/Clases-Funcionales-mobile.webp";
 import personalImg from "../assets/Personal-trainner.webp";
+import { paginas } from "../config/paginas";
+import { useMetadatos } from "../hooks/useMetadatos";
 
 const tarjetaVariants: Variants = {
   hidden: { opacity: 0, y: 40 },
@@ -15,14 +17,10 @@ const tarjetaVariants: Variants = {
 };
 
 export default function Servicios() {
+  useMetadatos(paginas.servicios);
+
   return (
     <>
-      <title>Servicios | 217 Funcional GYM</title>
-      <meta
-        name="description"
-        content="Descubre los servicios de 217 Funcional GYM, tu gimnasio de entrenamiento funcional en Ugena (Toledo)."
-      />
-
       <section className="relative h-[60svh] laptop:min-h-116 overflow-hidden">
         <picture className="absolute inset-0 w-full h-full pointer-events-none">
           <source

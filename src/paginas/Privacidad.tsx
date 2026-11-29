@@ -1,12 +1,10 @@
 import PaginaLegal from "../components/PaginaLegal";
 import { datos } from "../config/datos";
+import { paginas } from "../config/paginas";
 
 export default function Privacidad() {
   return (
-    <PaginaLegal
-      titulo="Política de privacidad"
-      descripcion="Cómo trata 217 Funcional GYM los datos personales de las personas que contactan con el gimnasio."
-    >
+    <PaginaLegal titulo="Política de privacidad" pagina={paginas.privacidad}>
       <h2>1. Responsable del tratamiento</h2>
       <ul>
         <li>

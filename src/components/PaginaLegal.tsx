@@ -1,17 +1,18 @@
 import type { ReactNode } from "react";
+import type { Pagina } from "../config/paginas";
+import { useMetadatos } from "../hooks/useMetadatos";
 
 interface Props {
-  titulo: string;
-  descripcion: string;
+  titulo: string; // el h1 que se ve en la página
+  pagina: Pagina; // título y descripción para Google (paginas.ts)
   children: ReactNode;
 }
 
-export default function PaginaLegal({ titulo, descripcion, children }: Props) {
+export default function PaginaLegal({ titulo, pagina, children }: Props) {
+  useMetadatos(pagina);
+
   return (
     <>
-      <title>{`${titulo} | 217 Funcional GYM`}</title>
-      <meta name="description" content={descripcion} />
-
       <section className="bg-black text-white pt-32 pb-20 px-4">
         <div className="max-w-3xl mx-auto bg-zinc-900/80 backdrop-blur-md rounded-2xl border border-zinc-800 shadow-xl p-8 md:p-12">
           <h1 className="font-staatliches text-4xl md:text-5xl uppercase tracking-wide mb-8">

@@ -7,19 +7,17 @@ import bannerDesktop from "../assets/Horario-desktop.webp";
 import bannerMobile from "../assets/Horario-mobile.webp";
 
 import fotoGimnasio from "../assets/Gym-Interior-mobile.webp";
+import { paginas } from "../config/paginas";
+import { useMetadatos } from "../hooks/useMetadatos";
 
 export default function Ubicacion() {
+  useMetadatos(paginas.ubicacion);
+
   const [mapaCargado, setMapaCargado] = useState(false);
   const [mostrarMapa, setMostrarMapa] = useState(false);
 
   return (
     <>
-      <title>Ubicación | 217 Funcional GYM</title>
-      <meta
-        name="description"
-        content="Cómo llegar a 217 Funcional GYM: Polígono Industrial La Frontera, Ugena (Toledo)."
-      />
-
       <section className="relative h-[60svh] laptop:min-h-112 overflow-hidden">
         <picture className="absolute inset-0 w-full h-full pointer-events-none">
           <source

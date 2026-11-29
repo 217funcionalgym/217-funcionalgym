@@ -2,11 +2,15 @@ import { Phone, Mail } from "lucide-react";
 import { useState } from "react";
 import { m } from "framer-motion";
 import { datos } from "../config/datos";
+import { paginas } from "../config/paginas";
+import { useMetadatos } from "../hooks/useMetadatos";
 
 import bannerDesktop from "../assets/Clases-Funcionales-desktop.webp";
 import bannerMobile from "../assets/Clases-Funcionales-mobile.webp";
 
 export default function Contacto() {
+  useMetadatos(paginas.contacto);
+
   const [nombre, setNombre] = useState("");
   const [mensaje, setMensaje] = useState("");
 
@@ -19,12 +23,6 @@ export default function Contacto() {
 
   return (
     <>
-      <title>Contacto | 217 Funcional GYM</title>
-      <meta
-        name="description"
-        content="Contacta con 217 Funcional GYM por teléfono, WhatsApp, Instagram o email. Estamos en Ugena (Toledo)."
-      />
-
       <section className="relative h-[60svh] laptop:min-h-110 overflow-hidden">
         <picture className="absolute inset-0 w-full h-full pointer-events-none">
           <source

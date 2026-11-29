@@ -1,2 +1,33 @@
+# Cabeceras de seguridad. Netlify las envía con cada página.
+# No las usan `npm run dev` ni `npm run preview`: solo la web publicada.
+#
+# Content-Security-Policy (CSP): lista de lo que la página puede cargar. Si alguien
+# colara código en la web, el navegador no lo ejecutaría.
+#   default-src 'self'      por defecto, solo cosas de nuestra propia web
+#   script-src 'self'       solo nuestro JavaScript (/assets), nada escrito en el HTML
+#   style-src 'self'        solo nuestro CSS
+#   img-src 'self'          solo nuestras imágenes
+#   font-src 'self'         las fuentes, alojadas en la propia web
+#   connect-src 'self'      la web solo habla con ella misma
+#   frame-src               solo el mapa de Google (Ubicación, al pulsar "Ver mapa")
+#   form-action 'self'      los formularios no se pueden enviar a otra web
+#   frame-ancestors 'none'  nadie puede meter nuestra web dentro de la suya
+#   base-uri, object-src    cierran dos trucos clásicos de inyección
+# X-Content-Type-Options: un archivo no puede hacerse pasar por otro tipo (un .jpg por código).
+# X-Frame-Options: lo mismo que frame-ancestors, para navegadores antiguos.
+# Referrer-Policy: a otras webs solo se les dice el dominio de donde viene la visita.
+# Permissions-Policy: la web no usa cámara, micrófono, ubicación, pagos ni USB.
+# Cross-Origin-Opener-Policy: las pestañas que abrimos (WhatsApp, Maps) no pueden tocar la nuestra.
+# (HTTPS obligatorio, Strict-Transport-Security, ya lo pone Netlify solo.)
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; frame-src https://maps.google.com https://www.google.com; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin
+
+# Lo de /assets lleva una huella en el nombre: si cambia el archivo, cambia el nombre.
+# Por eso se puede guardar un año en el navegador sin riesgo de ver una versión vieja.
 /assets/*
   Cache-Control: public, max-age=31536000, immutable

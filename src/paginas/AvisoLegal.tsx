@@ -1,12 +1,10 @@
 import PaginaLegal from "../components/PaginaLegal";
 import { datos } from "../config/datos";
+import { paginas } from "../config/paginas";
 
 export default function AvisoLegal() {
   return (
-    <PaginaLegal
-      titulo="Aviso legal"
-      descripcion="Aviso legal e información del titular del sitio web de 217 Funcional GYM."
-    >
+    <PaginaLegal titulo="Aviso legal" pagina={paginas.avisoLegal}>
       <h2>1. Datos identificativos</h2>
       <p>
         En cumplimiento del artículo 10 de la Ley 34/2002, de Servicios de la

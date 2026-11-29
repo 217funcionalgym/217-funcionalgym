@@ -1,13 +1,11 @@
 import { Link } from "react-router-dom";
 import PaginaLegal from "../components/PaginaLegal";
 import { datos } from "../config/datos";
+import { paginas } from "../config/paginas";
 
 export default function Cookies() {
   return (
-    <PaginaLegal
-      titulo="Política de cookies"
-      descripcion="Información sobre las cookies y los servicios de terceros que utiliza el sitio web de 217 Funcional GYM."
-    >
+    <PaginaLegal titulo="Política de cookies" pagina={paginas.cookies}>
       <h2>1. Qué son las cookies</h2>
       <p>
         Son pequeños archivos que un sitio web guarda en tu navegador para

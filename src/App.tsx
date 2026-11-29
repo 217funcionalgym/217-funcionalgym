@@ -6,8 +6,6 @@ import "./App.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
-import { Canonical } from "./components/Canonical";
-import { SeoLocalBusiness } from "./components/SeoLocalBusiness";
 import Inicio from "./paginas/Inicio";
 
 import horarioDesktop from "./assets/Horario-desktop.webp";
@@ -111,8 +109,6 @@ export default function App() {
   return (
     <LazyMotion features={domAnimation}>
       <MotionConfig reducedMotion="user">
-        <SeoLocalBusiness />
-        <Canonical />
         <ScrollToTop />
         <Navbar />
 

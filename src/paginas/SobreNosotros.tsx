@@ -11,8 +11,12 @@ import galeria4 from "../assets/rueda-mobile.webp";
 import galeria5 from "../assets/Servicios-mobile.webp";
 import galeria6 from "../assets/Horario-mobile.webp";
 import Datos from "../secciones/Datos";
+import { paginas } from "../config/paginas";
+import { useMetadatos } from "../hooks/useMetadatos";
 
 export default function SobreNosotros() {
+  useMetadatos(paginas.sobreNosotros);
+
   const [indiceAmpliado, setIndiceAmpliado] = useState<number | null>(null);
   const fotosGaleria = [
     galeria1,
@@ -37,12 +41,6 @@ export default function SobreNosotros() {
 
   return (
     <>
-      <title>Sobre nosotros | 217 Funcional GYM</title>
-      <meta
-        name="description"
-        content="Conoce 217 Funcional GYM: nuestro espacio y nuestra forma de entrenar en Ugena (Toledo)."
-      />
-
       <section className="relative h-[60svh] laptop:min-h-110 overflow-hidden">
         <picture className="absolute inset-0 w-full h-full pointer-events-none">
           <source
