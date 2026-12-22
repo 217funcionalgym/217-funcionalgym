@@ -35,5 +35,5 @@ export const datos = {
   },
   siteUrl: "https://217funcionalgym.es",
   email: "217funcionalgym@gmail.com",
-  instagram: "217funcionalgym",
+  instagram: "217funcionalgymclub",
 } as const;

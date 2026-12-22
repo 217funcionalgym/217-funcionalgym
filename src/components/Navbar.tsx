@@ -65,11 +65,11 @@ export default function Navbar() {
 
             {/* Versión Móvil (Por defecto): Carga solo en Móvil */}
             <img
-              src="/217-gym.webp"
+              src="/2177.webp"
               alt="217 GYM"
-              width="400"
-              height="234"
-              className="h-14 w-auto object-contain md:h-10 md:scale-200 hover:scale-110 md:hover:scale-225 transition-transform duration-300"
+              width="556"
+              height="246"
+              className="h-11 w-auto object-contain md:h-10 md:scale-200 hover:scale-110 md:hover:scale-225 transition-transform duration-300"
             />
           </picture>
         </Link>
