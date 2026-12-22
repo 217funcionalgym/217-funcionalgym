@@ -59,19 +59,13 @@ export default function Navbar() {
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           className="border-none bg-transparent p-0 cursor-pointer relative z-50 shrink-0"
         >
-          <picture className="flex items-center">
-            {/* Versión Escritorio (≥ 768px): Carga solo en PC */}
-            <source media="(min-width: 768px)" srcSet="/217.webp" />
-
-            {/* Versión Móvil (Por defecto): Carga solo en Móvil */}
-            <img
-              src="/2177.webp"
-              alt="217 GYM"
-              width="556"
-              height="246"
-              className="h-11 w-auto object-contain md:h-10 md:scale-200 hover:scale-110 md:hover:scale-225 transition-transform duration-300"
-            />
-          </picture>
+          <img
+            src="/2177.webp"
+            alt="217 GYM"
+            width="556"
+            height="246"
+            className="h-11 w-auto object-contain md:h-7 hover:scale-110 transition-transform duration-300"
+          />
         </Link>
 
         <ul className="hidden md:flex gap-8 list-none whitespace-nowrap">

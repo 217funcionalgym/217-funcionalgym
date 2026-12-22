@@ -41,7 +41,7 @@ export function datosEstructurados(): Record<string, unknown> {
     legalName: datos.legal.titular,
     description: paginas.inicio.descripcion,
     url: urlPagina("/"),
-    logo: urlPagina("/217.webp"),
+    logo: urlPagina("/2177.webp"),
     image: urlPagina("/imagen-compartir.jpg"),
     telephone: datos.phone.call,
     email: datos.email,
